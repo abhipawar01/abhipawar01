@@ -52,9 +52,9 @@ No more alt-tabbing to the terminal every time an agent asks *"can I run this?"*
 </td>
 <td width="50%" valign="top">
 
-<img src="./assets/hookvault-demo.svg" width="100%" alt="HookVault demo: outlier badge, save, repurpose"/>
+<img src="./assets/hookvault-demo.svg" width="100%" alt="LootedIdeas demo: outlier badge, save, repurpose"/>
 
-#### 🪝 HookVault
+#### 🪝 LootedIdeas
 **A Chrome extension for creators: swipe file, outlier finder and AI repurposer.**
 
 Find what works, save it, turn it into posts.
@@ -66,8 +66,7 @@ Find what works, save it, turn it into posts.
 
 `Chrome (Manifest V3)` · `Cloudflare Workers + D1` · `Freemium`
 
-[![HookVault](https://img.shields.io/badge/HookVault-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lootedideas-site.pages.dev)
-[![Source](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github)](https://github.com/abhipawar01/HookVault)
+[![LootedIdeas](https://img.shields.io/badge/LootedIdeas-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lootedideas-site.pages.dev)
 
 </td>
 </tr>
